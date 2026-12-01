@@ -126,4 +126,5 @@ Demonstrations and a deeper technical walkthrough are available to hiring teams 
 
 ---
 
-© 2026 gacorica88. All rights reserved. No license is granted to use, copy or modify any material in this repository.
+© 2026 gacorica88. All rights reserved.
+This repository is public for portfolio and review purposes only. No license is granted to copy, modify, manufacture, or distribute the design. Further technical detail is available to reviewers on request.
