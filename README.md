@@ -1,4 +1,4 @@
-# 3-Wearable-Edge-AI-Voice-Assistant
+# v3-Wearable-Edge-AI-Voice-Assistant
 
 <!--
   EDITING NOTES (HTML comments like this one don't render on GitHub)
