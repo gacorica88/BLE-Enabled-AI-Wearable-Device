@@ -1,4 +1,4 @@
-# BLE-Enabled AI Wearable Device
+# 3-Wearable-Edge-AI-Voice-Assistant
 
 <!--
   EDITING NOTES (HTML comments like this one don't render on GitHub)
